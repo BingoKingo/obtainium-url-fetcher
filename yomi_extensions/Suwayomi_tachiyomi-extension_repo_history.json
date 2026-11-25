@@ -1,18 +1,18 @@
 [
   {
-    "name": "tachiyomi-all.tachidesk-v1.4.29.apk",
-    "path": "apk/tachiyomi-all.tachidesk-v1.4.29.apk",
-    "sha": "e70c9e00ca101fb46f07d5021804a2f3f6c6ed5d",
-    "size": 312625,
-    "url": "https://api.github.com/repos/Suwayomi/tachiyomi-extension/contents/apk/tachiyomi-all.tachidesk-v1.4.29.apk?ref=repo",
-    "html_url": "https://github.com/Suwayomi/tachiyomi-extension/blob/repo/apk/tachiyomi-all.tachidesk-v1.4.29.apk",
-    "git_url": "https://api.github.com/repos/Suwayomi/tachiyomi-extension/git/blobs/e70c9e00ca101fb46f07d5021804a2f3f6c6ed5d",
-    "download_url": "https://raw.githubusercontent.com/Suwayomi/tachiyomi-extension/repo/apk/tachiyomi-all.tachidesk-v1.4.29.apk",
+    "name": "tachiyomi-all.tachidesk-v1.4.30.apk",
+    "path": "apk/tachiyomi-all.tachidesk-v1.4.30.apk",
+    "sha": "0915cb4fd7176985cb53505fd2f68ba6bd90d492",
+    "size": 313043,
+    "url": "https://api.github.com/repos/Suwayomi/tachiyomi-extension/contents/apk/tachiyomi-all.tachidesk-v1.4.30.apk?ref=repo",
+    "html_url": "https://github.com/Suwayomi/tachiyomi-extension/blob/repo/apk/tachiyomi-all.tachidesk-v1.4.30.apk",
+    "git_url": "https://api.github.com/repos/Suwayomi/tachiyomi-extension/git/blobs/0915cb4fd7176985cb53505fd2f68ba6bd90d492",
+    "download_url": "https://raw.githubusercontent.com/Suwayomi/tachiyomi-extension/repo/apk/tachiyomi-all.tachidesk-v1.4.30.apk",
     "type": "file",
     "_links": {
-      "self": "https://api.github.com/repos/Suwayomi/tachiyomi-extension/contents/apk/tachiyomi-all.tachidesk-v1.4.29.apk?ref=repo",
-      "git": "https://api.github.com/repos/Suwayomi/tachiyomi-extension/git/blobs/e70c9e00ca101fb46f07d5021804a2f3f6c6ed5d",
-      "html": "https://github.com/Suwayomi/tachiyomi-extension/blob/repo/apk/tachiyomi-all.tachidesk-v1.4.29.apk"
+      "self": "https://api.github.com/repos/Suwayomi/tachiyomi-extension/contents/apk/tachiyomi-all.tachidesk-v1.4.30.apk?ref=repo",
+      "git": "https://api.github.com/repos/Suwayomi/tachiyomi-extension/git/blobs/0915cb4fd7176985cb53505fd2f68ba6bd90d492",
+      "html": "https://github.com/Suwayomi/tachiyomi-extension/blob/repo/apk/tachiyomi-all.tachidesk-v1.4.30.apk"
     }
   }
 ]
